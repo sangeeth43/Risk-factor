@@ -1,0 +1,218 @@
+{
+  "3a90686b0924": {
+    "doc_id": "3a90686b0924",
+    "filename": "B. Subcontract Agreement Long Form for Rwanda (rev 2)[66].pdf",
+    "pages": 109,
+    "chunks": 676,
+    "ocr_used": false,
+    "report": {
+      "doc_id": "3a90686b0924",
+      "filename": "B. Subcontract Agreement Long Form for Rwanda (rev 2)[66].pdf",
+      "findings": [
+        {
+          "chunk_id": "3a90686b0924:2:1",
+          "page": 2,
+          "category": "Financial",
+          "severity": "High",
+          "affected_party": "Subcontractor",
+          "rationale": "The clause assigns all IP rights to the Contractor on creation, allowing them to freely copy, transfer, and sub-license without compensation. This appropriates all project-specific IP, including system configurations and integration methodologies.",
+          "mitigation": "Negotiate a carve-out for background IP or seek monetary consideration for assignment.",
+          "clause_excerpt": "Page 2 of 109 \n \n \n \n \nTABLE OF CONTENTS \n \n(Insert Subcontractor name and Scope of works) \n \n \nSUBCONTRACT AGREEMENT \n \nB. SECTION 1 \u2013 APPENDICES \nAPPENDIX 1 Contractor\u2019s Letter of Acceptance to Subcontractor \nAPPENDIX 2 Appendix to the Subcontractor's Offer / Special Conditions \nAPPENDIX 3 Particular Conditions \nC. SECTION 2 \u2013 ANNEXURES \nANNEXURE A \nParticulars of the Main Contract \nANNEXURE B \nScope of Subcontract Works and Schedule of Subcontract \nDocuments \nANNEXURE C \nTaking-Over by the Co"
+        },
+        {
+          "chunk_id": "3a90686b0924:3:6",
+          "page": 3,
+          "category": "Financial",
+          "severity": "Medium",
+          "affected_party": null,
+          "rationale": "The Terms of payment clause allows for advance payments, which can be recoverable through deductions from certified interim payment invoices. This may lead to cash flow issues if not properly managed.",
+          "mitigation": "Negotiate a clear and reasonable amortization rate (AP %) for advance payment deductions, ensuring that the Subcontractor's cash flow is not significantly impacted.",
+          "clause_excerpt": "surable), for the following Scope of \nWork: \n \n(Insert Subcontractor Scope of Works with Project name) \n \n4. The Terms of payment shall be as follows.  \n \nItem \nSub-Clause Data \nAdvance Payment \n \n \n \n \n \n \n \n \n \n \n \n \n \n14.2 \n \n \n \n \n \n \n \n \n \nAdvance \npayment \npayable \n= \n(Insert \nApplicable or Not Applicable) \n \nIf applicable, the value of advance payment is \nequal to (Insert %) of the Accepted \nSubcontract Amount. \nAdvance Payment shall be recoverable \nthrough deductions from the certified i"
+        },
+        {
+          "chunk_id": "3a90686b0924:4:7",
+          "page": 4,
+          "category": "Financial",
+          "severity": "Medium",
+          "affected_party": "Contractor",
+          "rationale": "The clause specifies an interim payment period of '[Insert agreed Days]' from receipt of the Subcontractor's original invoice, which is not yet formally confirmed. This creates uncertainty and potential delays in payments.",
+          "mitigation": "Negotiate a formal agreement on the payment period, aligning it with the default period specified in Particular Conditions (SC 14.6.10) or Appendix 2, to avoid delays and ensure timely payments.",
+          "clause_excerpt": "Page 4 of 109 \n \nInterim Subcontract Payments \n14.6 \n(Insert agreed Days) from receipt of the \nSubcontractor's original invoice. The Invoice \nmust match the approved Subcontractor's \npayment application by the Contractor's \nQuantity Surveyor forming part of the \nmonthly statement in clause 14.3 \nFor detailed Payment Terms and \nConditions, refer to Special Conditions. \n \n5. In consideration of the payments to be made by the Contractor to the Subcontractor, \nthe   Subcontractor undertakes to execu"
+        }
+      ],
+      "counts_by_category": {
+        "Financial": 3
+      },
+      "counts_by_severity": {
+        "High": 1,
+        "Medium": 2
+      }
+    }
+  },
+  "43d2b144023c": {
+    "doc_id": "43d2b144023c",
+    "filename": "2011 FIDIC-Condition-of-Sub-Contract-2011.pdf",
+    "pages": 72,
+    "chunks": 420,
+    "ocr_used": false,
+    "report": {
+      "doc_id": "43d2b144023c",
+      "filename": "2011 FIDIC-Condition-of-Sub-Contract-2011.pdf",
+      "findings": [
+        {
+          "chunk_id": "43d2b144023c:2:8",
+          "page": 2,
+          "category": "Legal Liability",
+          "severity": "Low",
+          "affected_party": null,
+          "rationale": "The clause emphasizes the importance of obtaining expert legal advice in specific situations, including contract execution and termination.",
+          "mitigation": "Negotiate a provision that requires the contractor to obtain independent legal advice before entering into or terminating the contract.",
+          "clause_excerpt": "publications are not \nexhaustive and are only intended to provide general guidance. They should not be relied upon in \na specific situation or issue. Expert legal advice should be obtained whenever appropriate, and \nparticularly before entering into or terminating a contract."
+        },
+        {
+          "chunk_id": "43d2b144023c:3:11",
+          "page": 3,
+          "category": "Legal Liability",
+          "severity": "High",
+          "affected_party": "Subcontractor",
+          "rationale": "The clause requires the Subcontractor to maintain all Rwanda trade and statutory licences, which creates potential Professional Indemnity exposure not covered by standard CAR insurance.",
+          "mitigation": "Negotiate restoration of FIDIC 2011 Subcontractor-protective clauses; if deviations are non-negotiable, quantify the value of each deletion and add to Subcontract Price.",
+          "clause_excerpt": "w. Their valuable comments were reviewed by the Subcontract Task Group \nand, where considered appropriate, have influenced the wording of the clauses. \nRomano Allione of the Dispute Review Board Foundation, USA; Des Barry, JB \nBarry & Partners, Ireland; Brian Bond, Consulting Engineer, Ireland; Pieter de Bruijn, \nBallast Nedam Infra B.V., Netherlands; Gerlando Butera, Nabarro LLP Solicitors, \nUK; Salvatore Castro on behalf of the Council of Engineering Consultants of the \nPhilippines; Donald Cha"
+        },
+        {
+          "chunk_id": "43d2b144023c:8:27",
+          "page": 8,
+          "category": "Financial",
+          "severity": "Medium",
+          "affected_party": "Contractor",
+          "rationale": "The clause mentions the issue of retention and its release, which can lead to financial claims if not released within agreed periods.",
+          "mitigation": "Issue formal retention release notice immediately upon each trigger event. Issue retention release demand with SAR amount and payment deadline.",
+          "clause_excerpt": "Issue of the \nSubmission Issue of the \nSC 8.1 \nSC 10.1 \nSC 11.3 \nSubcontract of the \nContractor's \nCommencement \nIssue of the \nIssue of the \nTender \nSubcontract Letter of \nDate for the \nTaking-Over \nPerformance \nDocuments \nOffer \nAcceptance \nSubcontract Works \nCertificate \nCertificate \nSC 11.2 \nSubcontract \nDefects \nSC 8.2 Subcontract Time for \nDelay attributable \nNotification \nCommencement \nCompletion 1 \nto the Contractor 2 \nPeriod \n~Ol1Ce>14a \n\u25ba \n-\n~ \n-\n-\n<28d \n<21d \n<I \n\u25ba \nI \nTender \nSC 4.2 I"
+        },
+        {
+          "chunk_id": "43d2b144023c:8:29",
+          "page": 8,
+          "category": "Financial",
+          "severity": "Medium",
+          "affected_party": "Subcontractor",
+          "rationale": "The clause outlines a payment cycle with multiple stages, including certification by the Subcontractor and release of payments. This may introduce delays or uncertainty in the payment process.",
+          "mitigation": "Negotiate a specific payment schedule and clarify the roles and responsibilities of each party to ensure timely and accurate payments.",
+          "clause_excerpt": "In order to indicate the sequence of events, the above diagram is based upon the example of the \nSubcontractor failing to comply with Sub-Clause 8.2. \nSC 14.3 \nSubcontractor \nsubmits monthly \nstatement to the \nContractor \nMonthly \n7d \nMC 14.3 \nContractor \nsubmits \nStatement to the \nEngineer \n<28d \nMC 14.6 \nEngineer issues \nInterim Payment \nCertificate to the \nContractor \nMC 14.7 \nEmployer makes payment to the Contractor \n7d \nSC 14.6 \nContractor makes payment \nto the Subcontractor \nInterim \nPayme"
+        },
+        {
+          "chunk_id": "43d2b144023c:9:30",
+          "page": 9,
+          "category": "Legal Liability",
+          "severity": "High",
+          "affected_party": "Subcontractor",
+          "rationale": "The clause outlines the process for submitting claims and resolving disputes, which may lead to legal liability for the Subcontractor if not handled properly.",
+          "mitigation": "The Subcontractor should ensure that they submit fully detailed claims in a timely manner and engage in consultation with the Contractor to reach an agreement. If a dispute arises, the Subcontractor should promptly notify the Contractor and propose an independent expert determination from a pre-agreed panel.",
+          "clause_excerpt": "The Subcontractor became aware \nSC 20.2(b) \nSubcontractor submits \nfully detailed claim \nSC 20.4 \nor should have become aware of the \nevent or circumstance giving rise to \nthe Subcontractor's claim \nA Party gives Notice \nof Dispute \n\u25c4 \nThe dispute \ndoes not \nconcern \na Main \nContract \ndispute \nThe dispute \nconcerns \na Main \nContract \ndispute \n< 35 d or period \nSC 20.2(d) \nproposed by \nContractor consults \nSubcontractor and \nwith the Subcontractor \napproved by Contractor \nin an endeavour to \n-\n-\n"
+        },
+        {
+          "chunk_id": "43d2b144023c:9:31",
+          "page": 9,
+          "category": "Legal Liability",
+          "severity": "High",
+          "affected_party": "Contractor and Subcontractor",
+          "rationale": "The clause outlines the process for resolving disputes, including the appointment of a Dispute Adjudication Board (DAB). The Contractor's decision is final if consultation fails, creating an inherent conflict of interest.",
+          "mitigation": "Require independent expert determination from a pre-agreed panel if consultation fails to reach agreement within 21 days. Contractor's decision should be subject to immediate formal challenge without Completion Certificate pre-condition.",
+          "clause_excerpt": "nder the \nSubcontract \nSC 20.4 \nA Party gives Notice \nof a Dispute \nSC 20.5 \nParties appoint \nSubcontract DAB \n\u25c4- -\n-<42d--\u00b7 \n-\u25ba \n\u25c4- -\n- <28d ___ __.. \nSC 20.5 \nParties appoint \nSC 20.4 \nSubcontract DAB \nContractor \n~ \n<84d \n-\u25ba \nnotifies dispute \ntouches issue(s) MC 20.4 Main \ninvolved in Main \nContract DAB \nContract dispute gives its decision \n\u25ba \nSC 20.2(d) Contractor makes SC 20.4 Contractor may \n\u2022 a fair decision. Notifies \nSubcontractor with reasons."
+        },
+        {
+          "chunk_id": "43d2b144023c:9:34",
+          "page": 9,
+          "category": "Legal Liability",
+          "severity": "Medium",
+          "affected_party": "Subcontractor",
+          "rationale": "The clause allows either party to refer a dispute to the Subcontract DAB if the other party fails to provide reasons within 14 days, which may lead to unforeseen delays and increased liability for the Subcontractor.",
+          "mitigation": "Request clarification on the process for referring disputes to the Subcontract DAB and ensure that the Subcontractor has sufficient time to respond before a dispute is escalated.",
+          "clause_excerpt": "1 . \nIf the Contractor does not so notify the Subcontractor with reasons within 14 days, either Party shall be \nentitled to refer the Subcontract dispute to the Subcontract DAB. \n2. \nPursuant to the provisions of Main Contract Clause 20.4, referred to in Subcontract Sub-Clause 20.6. \n\u00a9 FIDIC 2011"
+        },
+        {
+          "chunk_id": "43d2b144023c:10:35",
+          "page": 10,
+          "category": "Financial",
+          "severity": "Medium",
+          "affected_party": "Subcontractor",
+          "rationale": "The clause allows the Subcontractor to claim additional payment and/or extension of time, which may lead to financial implications.",
+          "mitigation": "Negotiate a clear process for fair decision-making by the Contractor, including providing reasons for any additional payment or time extensions.",
+          "clause_excerpt": "The Subcontractor is \nSC 20.2(d) \naware of the event or \nContractor consults with the \ncircumstance giving \nSubcontractor in an endeavour \nrise to the claim. \nto reach an agreement \n<35d \n-\n-\n<21d \n<42d \n-\n-\n-\n, \nSC 20.2(d) \nSC 20.4 \nA Party \nA Party may \nmay \ngive Notice of \ninitiate \nDispute \nArbitration \n<56d \n\u25c4 \n\u25ba \nParties attempt amicable \nsettlement \nSC 20.1 \nSubcontractor \ngives notice of \nclaim for additional \npayment and/ or \nextension of time \nSC 20.2(b) \nSubcontractor \nsubmits fully d"
+        },
+        {
+          "chunk_id": "43d2b144023c:10:36",
+          "page": 10,
+          "category": "Financial",
+          "severity": "Medium",
+          "affected_party": "Subcontractor",
+          "rationale": "The clause allows the Contractor to make additional payment and/or grant an extension of time without specifying a limit, which may lead to unforeseen financial burdens on the Subcontractor.",
+          "mitigation": "Negotiate a cap on additional payments and extensions of time to ensure the Subcontractor's financial exposure is manageable.",
+          "clause_excerpt": "ractor makes fair decision. \nNotifies Subcontractor with \nreasons. Makes additional \npayment (if any) and/or grants \nan extension of time (if any). \n. \nSequence of Subcontractor Claims and Disputes envisaged in First Alternative Clause 20 given in \nthe Guidance for the Preparation of Particular Conditions of Subcontract \nSubcontractor \nSC 20.2(i) \nSC 20.2 \naware of the \nContractor \nContractor \nevent event or \nnotifies \nresponds to \ncircumstance giving claim is \nSubcontractor's \nrise to the claim"
+        },
+        {
+          "chunk_id": "43d2b144023c:10:37",
+          "page": 10,
+          "category": "Legal Liability",
+          "severity": "Medium",
+          "affected_party": "Subcontractor",
+          "rationale": "The clause outlines a process for resolving claims, including the appointment of an arbitral referee (SC 20.2) and the submission of detailed claims (SC 20.3). This creates a risk of legal liability for the Subcontractor if the claim is deemed 'Unrelated' (SC 20.3(1)&(2)) or if the Contractor's decision is challenged (SC 20.4).",
+          "mitigation": "The Subcontractor can mitigate this risk by ensuring that all claims are properly documented and submitted in accordance with the clause, and by engaging in formal consultations with the Contractor to resolve any disputes.",
+          "clause_excerpt": "a \nof Related \npayment and/or \nRelated \nClaim to pre-\nextension of time \nClaim2 \narbitral referee \nSC 20.2 \nPre-arbitral \nreferee \nappointed \n<21d \n.. \n\u25ba \nSC 20.2 \nPre-arbitral \ndecides \nclaim is \nRelated or \nUnrelated \nSC 20.3(1 )&(2) \nSC 20.3(3) \nSC 20.3(4)&(5) \nSubcontractor \nContractor \nContractor \nsubmits detailed \napproves or \nmakes \nUnrelated Claim \ndisapproves \ndecision \nUnrelated \nClaim \n<42d \nRelated \nClaim \nSC 20.4(1) \nContractor \nsubmits \nnotice of \nclaim under \nMC \nSC 20.3(4) \nContr"
+        },
+        {
+          "chunk_id": "43d2b144023c:10:38",
+          "page": 10,
+          "category": "Legal Liability",
+          "severity": "Medium",
+          "affected_party": "Subcontractor",
+          "rationale": "The clause allows the Contractor to unilaterally decide on Subcontractor claims, which may lead to disputes and potential legal liability for the Subcontractor.",
+          "mitigation": "Insert a provision requiring mutual agreement or arbitration in case of disputes, as per KB#2",
+          "clause_excerpt": "Subcontractor Claims envisaged in Second Alternative Clause 20 given in the \nGuidance for the Preparation of Particular Conditions of Subcontract \n1. \nIf Contractor does not notify within 7 days of Subcontractor's notice, the claim to be considered an Unrelated \nClaim. \n2. \nIf Subcontractor does not object within 7 days, the claim considered accepted as a Related Claim. \n3. \nContractor's decision to follow consultation with Subcontractor in an endeavour to reach agreement. \nSubcontractor may not"
+        },
+        {
+          "chunk_id": "43d2b144023c:11:40",
+          "page": 11,
+          "category": "Legal Liability",
+          "severity": "High",
+          "affected_party": "Subcontractor",
+          "rationale": "The clause creates a potential conflict of interest for the Contractor, who is the ultimate decision-maker when consultation fails. This may lead to unfair treatment of the Subcontractor.",
+          "mitigation": "Negotiate a clear process for resolving disputes and ensure that the Contractor's decision-making process is transparent and fair.",
+          "clause_excerpt": "1 -\u25ba \u25c4--<84d---\u25ba <7d \n<7d \n\u25c4-<7d-\u25ba \nSubcontractor assists \nContractor in pursuing \nRelated Dispute \nSC 20.8(1) \nSC 20.8(7) \nContractor refers \nSubcon\\ractor \nRelated Dispute to \nmay give notice \nMain Contract DAB\n2 \nof dissatisfaction \nSC 20.6 \nMC 20.4 \nSC 20.8(6) \nA Party gives \nMain \nContractor notifies \nNotice of Dispute \nContract \nSubcontractor \narising from a \nDAB gives \nof Main Contract \nRelated Claim \nits decision \nDAB decision \n\u25c4-~---<56d------\nSC 20.8(8) \nContractor may \nissue notice \nd"
+        },
+        {
+          "chunk_id": "43d2b144023c:11:42",
+          "page": 11,
+          "category": "Legal Liability",
+          "severity": "Medium",
+          "affected_party": "Subcontractor",
+          "rationale": "The clause establishes a time limit for referring related disputes to the Main Contract DAB, and failure to do so within 56 days or respond to Employer's benefit within 14 days will result in the dispute being considered unrelated. This may lead to increased legal liability for the Subcontractor.",
+          "mitigation": "Negotiate a longer timeframe for referring related disputes to the Main Contract DAB (e.g., 90 days) and ensure that the Subcontractor has sufficient time to respond to Employer's benefit.",
+          "clause_excerpt": "56 days if Main Contract DAB not in place at time of Notice of Dispute. \n2. \nIf Contractor does not refer Related Dispute to Main Contract DAB within less than 28 days (or 56 days), dispute \nto be considered an Unrelated Dispute. \n3. \nIf Contractor does not respond, dispute to be considered an Unrelated Dispute. \n4. \nWithin less than 14 days of receiving benefit from Employer. Within less than 28 days, Subcontractor may notify \ndissatisfaction with decided share. Within less than 7 days, Contrac"
+        }
+      ],
+      "counts_by_category": {
+        "Legal Liability": 9,
+        "Financial": 4
+      },
+      "counts_by_severity": {
+        "Low": 1,
+        "High": 4,
+        "Medium": 8
+      }
+    }
+  },
+  "f1e7e63f99f6": {
+    "doc_id": "f1e7e63f99f6",
+    "filename": "TEMPLATE - Subcontract - Construction Build Contract (Lump Sum) - MBS Stadium_FINAL.pdf",
+    "pages": 377,
+    "chunks": 2575,
+    "ocr_used": true,
+    "report": {
+      "doc_id": "f1e7e63f99f6",
+      "filename": "TEMPLATE - Subcontract - Construction Build Contract (Lump Sum) - MBS Stadium_FINAL.pdf",
+      "findings": [],
+      "counts_by_category": {},
+      "counts_by_severity": {}
+    }
+  }
+}
