@@ -1,12 +1,14 @@
 from pathlib import Path
+
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
-    ollama_base_url: str = "http://localhost:11434"
-    ollama_model: str = "llama3:8b"
+    # --- Groq (replaces local Ollama) ---
+    groq_api_key: str = ""
+    groq_model: str = "llama3-8b-8192"
 
     embed_model: str = "sentence-transformers/all-MiniLM-L6-v2"
 
@@ -15,7 +17,9 @@ class Settings(BaseSettings):
     report_dir: Path = Path("./data/reports")
 
     # Reference risk knowledge base (RAG over prior risk assessments).
-    risk_kb_dir: Path = Path("C:/Users/sange/OneDrive/Desktop/risk")
+    # Relative path now (was a hardcoded Windows desktop path) — override
+    # with RISK_KB_DIR env var if you want a different location.
+    risk_kb_dir: Path = Path("./data/risk_kb")
     risk_kb_collection: str = "risk_kb"
     risk_kb_top_k: int = 4
 
@@ -23,10 +27,11 @@ class Settings(BaseSettings):
     chunk_overlap: int = 150
     top_k: int = 6
 
-    # How many chunks to classify in parallel against Ollama. Ollama serves
-    # concurrent requests (see OLLAMA_NUM_PARALLEL on the server side — set it
-    # to match this number for the bump to actually take effect).
-    analyze_concurrency: int = 8
+    # How many chunks to classify in parallel against Groq. Groq's API
+    # handles concurrent requests fine; lower this if you hit rate limits
+    # on the free tier.
+    analyze_concurrency: int = 4
+
     # Cap tokens generated per classification — the JSON answer is short, so
     # this stops the model from rambling and cuts latency per call.
     num_predict: int = 256
@@ -42,5 +47,5 @@ class Settings(BaseSettings):
 
 settings = Settings()
 
-for d in (settings.chroma_dir, settings.upload_dir, settings.report_dir):
+for d in (settings.chroma_dir, settings.upload_dir, settings.report_dir, settings.risk_kb_dir):
     d.mkdir(parents=True, exist_ok=True)
