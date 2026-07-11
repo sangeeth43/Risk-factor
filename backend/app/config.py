@@ -9,6 +9,7 @@ class Settings(BaseSettings):
     # --- Groq (replaces local Ollama) ---
     groq_api_key: str = ""
     groq_model: str = "llama3-8b-8192"
+    groq_base_url: str = "https://api.groq.com/openai/v1"
 
     embed_model: str = "sentence-transformers/all-MiniLM-L6-v2"
 

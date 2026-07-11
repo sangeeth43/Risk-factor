@@ -1,0 +1,28 @@
+# Single-app Streamlit deployment (UI + pipeline in one process).
+# The pipeline modules live under backend/app and are imported directly.
+
+streamlit==1.39.0
+pandas==2.2.3
+
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+PyMuPDF==1.24.10
+pytesseract==0.3.13
+Pillow==10.4.0
+
+chromadb==0.5.5
+sentence-transformers==3.1.1
+
+# chromadb needs sqlite >= 3.35. Some Linux hosts (incl. older Streamlit Cloud
+# images) ship an older stdlib sqlite3; this provides a newer one that
+# contract_service.py swaps in. Linux-only so Windows/macOS local installs
+# keep using the platform sqlite3.
+pysqlite3-binary; sys_platform == "linux"
+
+httpx==0.27.2
+tenacity==9.0.0
+
+python-docx==1.1.2
+openpyxl==3.1.5
+reportlab==4.2.2

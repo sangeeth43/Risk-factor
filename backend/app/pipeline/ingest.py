@@ -13,9 +13,24 @@ from app.config import settings
 from app.models import Chunk
 
 try:
+    import os
+    import shutil as _shutil
+
     import pytesseract
-    pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
-    _HAS_TESSERACT = True
+
+    # On Linux (e.g. Streamlit Community Cloud, where tesseract-ocr is installed
+    # via packages.txt) the binary is on PATH, so let pytesseract find it. Only
+    # fall back to the default Windows install location when it exists locally.
+    _tess_cmd = os.getenv("TESSERACT_CMD") or _shutil.which("tesseract")
+    if not _tess_cmd:
+        _win_default = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+        if os.path.exists(_win_default):
+            _tess_cmd = _win_default
+    if _tess_cmd:
+        pytesseract.pytesseract.tesseract_cmd = _tess_cmd
+        _HAS_TESSERACT = True
+    else:
+        _HAS_TESSERACT = False
 except Exception:
     _HAS_TESSERACT = False
 

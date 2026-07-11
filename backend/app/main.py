@@ -54,7 +54,7 @@ app.add_middleware(
 
 @app.get("/health")
 def health() -> dict:
-    return {"status": "ok", "model": settings.ollama_model}
+    return {"status": "ok", "model": settings.groq_model}
 
 
 @app.get("/risk-kb/status")

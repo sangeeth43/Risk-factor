@@ -67,6 +67,52 @@ For GPU acceleration, uncomment the `deploy.resources` block under `ollama` in [
 
 ---
 
+## Deploy to Streamlit Community Cloud (single app)
+
+The whole pipeline now runs **in one Streamlit process** — no separate FastAPI
+backend to host. The LLM is Groq (a cloud API), and OCR uses the `tesseract-ocr`
+system package. Entry point: [`streamlit_app.py`](streamlit_app.py).
+
+Deploy files at the repo root:
+
+| File                       | Purpose                                            |
+| -------------------------- | -------------------------------------------------- |
+| `streamlit_app.py`         | Merged UI + pipeline (calls `contract_service.py`) |
+| `contract_service.py`      | In-process wrappers around `backend/app` pipeline  |
+| `requirements.txt`         | Python deps for the deployed app                   |
+| `packages.txt`             | apt packages (`tesseract-ocr`)                     |
+| `.streamlit/config.toml`   | Theme + upload size                                |
+| `.streamlit/secrets.toml`  | **Local only** (git-ignored) — Groq key            |
+
+**Steps:**
+
+1. Get a Groq API key at <https://console.groq.com/keys>.
+2. Push this repo to GitHub.
+3. Go to <https://share.streamlit.io> → **Create app** → pick this repo/branch.
+4. Set **Main file path** to `streamlit_app.py`.
+5. Under **Advanced settings → Secrets**, paste:
+   ```toml
+   GROQ_API_KEY = "gsk_...your key..."
+   GROQ_MODEL = "llama-3.1-8b-instant"
+   ```
+6. Deploy. First boot installs torch + downloads the MiniLM embedder (a few
+   minutes); later boots are fast.
+
+**Run the merged app locally:**
+
+```powershell
+pip install -r requirements.txt
+# put your key in .streamlit/secrets.toml (see .streamlit/secrets.toml.example)
+streamlit run streamlit_app.py
+```
+
+> Note: on Streamlit Community Cloud the `data/` directory (uploads, ChromaDB,
+> reports) is **ephemeral** — it resets when the app restarts. For durable
+> storage, point `CHROMA_DIR` / `UPLOAD_DIR` at a mounted volume or external
+> store. Tesseract OCR only triggers on image-only (scanned) pages.
+
+---
+
 ## API
 
 | Method | Endpoint                       | Purpose                                          |

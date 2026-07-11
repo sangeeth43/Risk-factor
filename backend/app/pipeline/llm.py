@@ -9,8 +9,12 @@ from tenacity import retry, stop_after_attempt, wait_exponential
 from app.config import settings
 
 
-class OllamaError(RuntimeError):
+class GroqError(RuntimeError):
     pass
+
+
+# Backwards-compatible alias — older code/imports referred to OllamaError.
+OllamaError = GroqError
 
 
 @retry(stop=stop_after_attempt(3), wait=wait_exponential(min=1, max=8), reraise=True)
@@ -22,31 +26,57 @@ def generate(
     timeout: float = 180.0,
     num_predict: int | None = None,
 ) -> str:
-    options: dict[str, Any] = {"temperature": temperature}
-    if num_predict is not None:
-        options["num_predict"] = num_predict
-    payload: dict[str, Any] = {
-        "model": settings.ollama_model,
-        "prompt": prompt,
-        "stream": False,
-        "options": options,
-        # Keep the model resident between calls so each request skips reload.
-        "keep_alive": "10m",
-    }
-    if system:
-        payload["system"] = system
-    if json_mode:
-        payload["format"] = "json"
+    """Call Groq's OpenAI-compatible chat completions endpoint.
 
-    url = f"{settings.ollama_base_url.rstrip('/')}/api/generate"
+    Keeps the same signature the rest of the pipeline expects (it was written
+    against the old Ollama client): `num_predict` maps to `max_tokens` and
+    `json_mode` enables Groq's JSON response format.
+    """
+    if not settings.groq_api_key:
+        raise GroqError(
+            "GROQ_API_KEY is not set. Add it to your environment, .env, or "
+            "Streamlit secrets."
+        )
+
+    messages: list[dict[str, str]] = []
+    if system:
+        messages.append({"role": "system", "content": system})
+    messages.append({"role": "user", "content": prompt})
+
+    payload: dict[str, Any] = {
+        "model": settings.groq_model,
+        "messages": messages,
+        "temperature": temperature,
+        "stream": False,
+    }
+    if num_predict is not None:
+        payload["max_tokens"] = num_predict
+    if json_mode:
+        payload["response_format"] = {"type": "json_object"}
+
+    url = f"{settings.groq_base_url.rstrip('/')}/chat/completions"
+    headers = {
+        "Authorization": f"Bearer {settings.groq_api_key}",
+        "Content-Type": "application/json",
+    }
     try:
         with httpx.Client(timeout=timeout) as client:
-            r = client.post(url, json=payload)
+            r = client.post(url, json=payload, headers=headers)
             r.raise_for_status()
             data = r.json()
-            return data.get("response", "")
+            return data["choices"][0]["message"]["content"] or ""
+    except httpx.HTTPStatusError as e:
+        # Surface Groq's error body — it explains rate limits / bad model names.
+        detail = ""
+        try:
+            detail = e.response.text
+        except Exception:
+            pass
+        raise GroqError(f"Groq call failed ({e.response.status_code}): {detail}") from e
     except httpx.HTTPError as e:
-        raise OllamaError(f"Ollama call failed: {e}") from e
+        raise GroqError(f"Groq call failed: {e}") from e
+    except (KeyError, IndexError) as e:
+        raise GroqError(f"Unexpected Groq response shape: {e}") from e
 
 
 def generate_json(

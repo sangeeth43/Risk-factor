@@ -1,0 +1,10 @@
+[server]
+# Contracts can be large scanned PDFs.
+maxUploadSize = 50
+
+[theme]
+base = "light"
+primaryColor = "#0f172a"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f8fafc"
+textColor = "#0f172a"
